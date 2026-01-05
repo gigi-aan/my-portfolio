@@ -116,6 +116,46 @@ ul{
     width: 100%;
 }
 
+.feature-content{
+    padding: 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.feature-icon{
+    font-size: 36px;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.feature-content h3{
+    color: var(--dark);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.feature-content p{
+    color: var(--dark-gray);
+    font-size: 14px;
+    line-height: 1.6;
+    padding-left: 0;
+}
+
+.feature2 .feature-content p,
+.feature3 .feature-content p,
+.feature4 .feature-content p{
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.feature2:hover .feature-content p,
+.feature3:hover .feature-content p,
+.feature4:hover .feature-content p{
+    opacity: 1;
+}
+
 .client-logo{
     display: flex;
     width: 100%;
